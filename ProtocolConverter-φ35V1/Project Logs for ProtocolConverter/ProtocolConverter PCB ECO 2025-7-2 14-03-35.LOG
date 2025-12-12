@@ -1,0 +1,27 @@
+Removed Member From Class: ClassName=Power Member=C7
+Removed Member From Class: ClassName=Power Member=H4
+Removed Member From Class: ClassName=Power Member=U5
+Change Component Designator: OldDesignator=C? NewDesignator=C50
+Change Component Designator: OldDesignator=C? NewDesignator=C51
+Change Component Designator: OldDesignator=C? NewDesignator=C52
+Change Component Designator: OldDesignator=C? NewDesignator=C53
+Change Component Designator: OldDesignator=C? NewDesignator=C54
+Change Component Designator: OldDesignator=C? NewDesignator=C55
+Change Component Designator: OldDesignator=C? NewDesignator=C56
+Change Component Designator: OldDesignator=C? NewDesignator=C57
+Added Member To Class: ClassName=ProtocolConverter Member=Component C8 100nF 50V
+Added Member To Class: ClassName=Power Member=Component C50 100nF 50V
+Added Member To Class: ClassName=Power Member=Component C51 100nF 50V
+Added Member To Class: ClassName=Power Member=Component C52 100nF 50V
+Added Member To Class: ClassName=Power Member=Component C53 100nF 50V
+Added Member To Class: ClassName=Power Member=Component C54 100nF 50V
+Added Member To Class: ClassName=Power Member=Component C55 100nF 50V
+Added Member To Class: ClassName=Power Member=Component C56 100nF 50V
+Added Member To Class: ClassName=Power Member=Component C57 100nF 50V
+Added Member To Class: ClassName=Power Member=Component H1 PH2.0Œ‘Ã˘
+Added Member To Class: ClassName=ProtocolConverter Member=Component H2 GH1.25-2PWB
+Added Member To Class: ClassName=ProtocolConverter Member=Component R3 10K¶∏
+Added Member To Class: ClassName=ProtocolConverter Member=Component SW1 BX-DS1.27-1PTP
+Added Member To Class: ClassName=Power Member=Component U2 AMS1117-3.3
+Added Member To Class: ClassName=ProtocolConverter Member=Component U3 STM32H723VGT6
+Added Member To Class: ClassName=ProtocolConverter Member=Component U4 W25Q64JVSSIQ

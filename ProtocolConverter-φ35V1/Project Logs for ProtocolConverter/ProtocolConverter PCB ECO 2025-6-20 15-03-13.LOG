@@ -1,0 +1,71 @@
+Removed Member From Class: ClassName=ProtocolConverter Member=CN??
+Removed Member From Class: ClassName=ProtocolConverter Member=U??
+Change Component Designator: OldDesignator=SW?? NewDesignator=SW2
+Change Component Designator: OldDesignator=U2 NewDesignator=U3
+Change Component Designator: OldDesignator=U3 NewDesignator=U4
+Change Component Designator: OldDesignator=U?? NewDesignator=U2
+Added Component: Designator=H1(CONN-TH_2P-P1.25_XUNPU_WAFER-GH1.25-2PWB)
+Add component (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Color"; Value = "米色"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Material"; Value = "黄铜"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Plating"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current Rating"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20220527/CB8773BFB0913C3B8ABD62CB38BA101A.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "WAFER-GH1.25-2PWB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Flame Retardant Rating"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Name"; Value = "1x2P 间距:1.25mm 卧贴 系列:GH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "XUNPU(讯普)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "WAFER-GH1.25-2PWB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "卧贴"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Pins"; Value = "2P"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of PINs Per Row"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Rows"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature"; Value = "-25℃~+85℃"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins Structure"; Value = "1x2P"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pitch"; Value = "1.25mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Plastic Material"; Value = "LCP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reference Series"; Value = "GH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Row Spacing"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplementary Features"; Value = "辅助焊脚"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Footprint"; Value = "SMD,P=1.25mm,卧贴"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C3029377"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Symbol"; Value = "WAFER-GH1.25-2PWB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = "125V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "X-Length of Bottom Edge on Board (Spacing Line)"; Value = "5.75mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Y-Width of Bottom Edge on Board"; Value = "5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Z-Height of the Board"; Value = "4.35mm"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found CONN-SMD_4P-P1.25_WAFER-MX1.25-4PWB
+Added Component: Designator=SW1(SW-TH_TS665ZJ)
+Add component (AddParameter): Name = "Actuator Style"; Value = "圆形按钮"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Actuator/Cap Color"; Value = "黑色"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Circuit"; Value = "单刀单掷"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Current"; Value = "50mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20200519/C557599_C93058E34E1879225DC935A3AAEF7EAA.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "TS665ZJ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Insulation Resistance"; Value = "100MΩ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Name"; Value = "6.2*6.2*5mm 卧插 轻触开关"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "SHOU HAN(首韩)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "TS665ZJ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mechanical Life"; Value = "5万次"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Style"; Value = "卧插"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Force"; Value = "250gf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Style"; Value = "PC引脚"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Strike Gundam"; Value = "带支架"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Footprint"; Value = "插件"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C557599"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switch Height"; Value = "5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switch Length"; Value = "6.2mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Switch Width"; Value = "6.2mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Symbol"; Value = "TS665ZJ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating (DC)"; Value = "12V"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=ProtocolConverter Member=Component H1 WAFER-GH1.25-2PWB
+Add Class Member: Failed to add class member : Component H2 WAFER-MX1.25-4PWB
+Added Member To Class: ClassName=ProtocolConverter Member=Component SW1 TS665ZJ
+Added Member To Class: ClassName=ProtocolConverter Member=Component U4 B0505XT-1WR3

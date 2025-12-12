@@ -1,0 +1,23 @@
+Change Component Designator: OldDesignator=U?? NewDesignator=U1
+Change Component Designator: OldDesignator=U?? NewDesignator=U2
+Added Component: Designator=U3(PWRM-SMD_B0505XT-1WR2)
+Add component (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Conversion Efficiency"; Value = "77%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20190416/C30338_08929A8219E1F7C6DC68932AC2C52263.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "B0505XT-1WR3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "input voltage (Vdc)"; Value = "4.5V~5.5V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Name"; Value = "B0505XT-1WR3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "MORNSUN(½ðÉýÑô)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "B0505XT-1WR3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of channel"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current (Max)"; Value = "200mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Voltage"; Value = "5V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "1W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Footprint"; Value = "SMD-5P,13.2x8.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C30338"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Symbol"; Value = "B0505T-1W"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=ProtocolConverter Member=Component U2 B2405S-2WR3
+Added Member To Class: ClassName=ProtocolConverter Member=Component U3 B0505XT-1WR3

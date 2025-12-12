@@ -1,0 +1,14 @@
+Added Component: Designator=U??(COMM-TH_CTM8251KAD)
+Add component (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20210426/C780080_5A5FECE770AF70F09BCFDB5E67D3C943.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "CTM8251KAD_C780080"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Name"; Value = "双路双隔离CAN收发器"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "ZLG(致远电子)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "CTM8251KAD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Footprint"; Value = "DIP-12"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C780080"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Symbol"; Value = "CTM8251KAD_C780080"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=ProtocolConverter Member=Component U?? CTM8251KAD

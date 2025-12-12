@@ -1,0 +1,8 @@
+Added Pin To Net: NetName=OSC_IN(PH0) Pin=C7-2
+Added Pin To Net: NetName=OSC_IN(PH0) Pin=U3-12
+Added Pin To Net: NetName=OSC_IN(PH0) Pin=X1-1
+Added Net: Name=OSC_IN(PH0)
+Added Pin To Net: NetName=OSC_OUT(PH1) Pin=C8-1
+Added Pin To Net: NetName=OSC_OUT(PH1) Pin=U3-13
+Added Pin To Net: NetName=OSC_OUT(PH1) Pin=X1-3
+Added Net: Name=OSC_OUT(PH1)

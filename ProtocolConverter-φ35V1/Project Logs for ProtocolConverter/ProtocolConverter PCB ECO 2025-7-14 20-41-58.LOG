@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=GND Pin=SW1-1
+Removed Pin From Net: NetName=NRST Pin=SW1-2
+Removed Member From Class: ClassName=ProtocolConverter Member=SW1
+Added Member To Class: ClassName=ProtocolConverter Member=Component C54 100nF 50V
+Added Member To Class: ClassName=Power Member=Component H? GH1.25-2PWB

@@ -1,0 +1,66 @@
+Removed Pin From Net: NetName=NetD0_2 Pin=H1-1
+Removed Pin From Net: NetName=24V Pin=U1-1
+Removed Pin From Net: NetName=0V Pin=U1-2
+Removed Pin From Net: NetName=VCC_5V Pin=U1-6
+Removed Member From Class: ClassName=Power Member=F?
+Removed Member From Class: ClassName=Power Member=U?
+Change Component Footprint: Designator=C2 Old Footprint=0603_C New Footprint=0805_C
+Change Component Footprint: Designator=U1 Old Footprint=PWRM-TH_BXXXXS-2WR3 New Footprint=PWRM-SMD_B24XXXT-2WR3
+Change Component Comment : Designator=C2 Old Comment=1uF 50V New Comment=10uF 50V
+Change Component Comment : Designator=R2 Old Comment=330Ω New Comment=500Ω
+Change Component Comment : Designator=U1 Old Comment=B2405S-2WR3 New Comment=B2405XT-2WR3
+Change component parameters: Designator = "C2" ("C2"); Footprint = "0603_C"; UniqueID = "\EJSQTOUZ" ("\EJSQTOUZ")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_1986.html"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Change component parameters: Designator = "U1" ("U1"); Footprint = "PWRM-TH_BXXXXS-2WR3"; UniqueID = "\HVKQERBW" ("\HVKQERBW")
+Change component parameters (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Conversion Efficiency"; Value = "83%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20210113/C2684914_E725E60322F264167EC3A51313184393.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device"; Value = "B2405XT-2WR3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "input voltage (Vdc)"; Value = "21.6V~26.4V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Insulated Voltage"; Value = "1.5kV"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LCSC Part Name"; Value = "B2405XT-2WR3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "MORNSUN(金升阳)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "B2405XT-2WR3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of channel"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Current (Max)"; Value = "400mA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Voltage"; Value = "5V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "2W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Footprint"; Value = "SMD-5P,13.2x8.5mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C2684916"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Symbol"; Value = "B2405XT-2WR3"; VariantName = "[No Variations]"
+Added Component: Designator=F1(F1206)
+Add component (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current Rating (Max)"; Value = "40A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20240529/E345352F9CE566E879BE8949EAA09A20.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "1206L020/48NR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hold Current"; Value = "200mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Name"; Value = "48V 0.20A 1206自恢复"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "LUTE(陆特)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "1206L020/48NR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Maximum Time to Trip"; Value = "100ms"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature"; Value = "-40℃~+85℃"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Voltage (Max)"; Value = "48V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Dissipation"; Value = "800mW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Resistance - Initial (Ri) (Min)"; Value = "350mΩ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Resistance - Post Trip (R1) (Max)"; Value = "2.7Ω"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Footprint"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C22446878"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Symbol"; Value = "1206L020/48NR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Trip Current"; Value = "460mA"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetD0_2 Pin=F1-2
+Added Pin To Net: NetName=0V Pin=U1-1
+Added Pin To Net: NetName=24V Pin=U1-2
+Added Pin To Net: NetName=VCC_5V Pin=U1-5
+Added Pin To Net: NetName=NetF1_1 Pin=F1-1
+Added Pin To Net: NetName=NetF1_1 Pin=H1-1
+Added Net: Name=NetF1_1
+Added Member To Class: ClassName=Power Member=Component F1 1206L020/36NR

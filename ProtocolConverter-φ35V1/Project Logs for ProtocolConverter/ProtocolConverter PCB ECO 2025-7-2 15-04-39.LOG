@@ -1,0 +1,35 @@
+Removed Pin From Net: NetName=24V Pin=H1-1
+Removed Member From Class: ClassName=Power Member=C7
+Removed Member From Class: ClassName=Power Member=R4
+Added Component: Designator=D0(SMA_L4.3-W2.6-LS5.2-RD)
+Add component (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Average Rectified Current (Io)"; Value = "3A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20230314/A80AE34493C69B89E2F4B1712F433538.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "SS34_C8678"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Diode Configuration"; Value = "黃蕾宒"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Forward Voltage (Vf@If)"; Value = "550mV@3A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Basic Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Name"; Value = "40V 3A 550mV@3A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "MDD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "SS34"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "SS34"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Leakage Current (Ir)"; Value = "500uA@40V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Voltage (Vr)"; Value = "40V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Footprint"; Value = "SMA(DO-214AC)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C8678"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Symbol"; Value = "SS34_C8678"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=24V Pin=D0-1
+Added Pin To Net: NetName=NetD0_2 Pin=D0-2
+Added Pin To Net: NetName=NetD0_2 Pin=H1-1
+Added Net: Name=NetD0_2
+Added Member To Class: ClassName=Power Member=Component C6 10nF 2kV
+Added Member To Class: ClassName=ProtocolConverter Member=Component C8 9pF 50V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C10 2.2uF 16V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C11 2.2uF 16V
+Added Member To Class: ClassName=Power Member=Component D0 SS34
+Added Member To Class: ClassName=Power Member=Component R3 1M次
+Added Member To Class: ClassName=ProtocolConverter Member=Component R5 22次
+Added Member To Class: ClassName=ProtocolConverter Member=Component R6 10K次
+Added Member To Class: ClassName=ProtocolConverter Member=Component R8 22次

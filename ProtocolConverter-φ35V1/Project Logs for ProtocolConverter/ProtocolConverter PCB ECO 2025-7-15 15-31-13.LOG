@@ -1,0 +1,28 @@
+Removed Pin From Net: NetName=VCC_5V Pin=C2-1
+Removed Pin From Net: NetName=GND Pin=C2-2
+Removed Pin From Net: NetName=VCC_5V Pin=C3-1
+Removed Pin From Net: NetName=GND Pin=C3-2
+Removed Pin From Net: NetName=VCC_3V3 Pin=C4-1
+Removed Pin From Net: NetName=GND Pin=C4-2
+Removed Pin From Net: NetName=CAN2G Pin=H2-4
+Removed Pin From Net: NetName=CAN2G Pin=H2-5
+Removed Pin From Net: NetName=CAN1G Pin=H3-3
+Removed Pin From Net: NetName=CAN1G Pin=H3-4
+Removed Pin From Net: NetName=VCC_3V3 Pin=H?-1
+Removed Pin From Net: NetName=GND Pin=H?-2
+Removed Pin From Net: NetName=GND Pin=H?-3
+Removed Pin From Net: NetName=VCC_5V Pin=H?-4
+Removed Pin From Net: NetName=CAN1H Pin=J?-1
+Removed Pin From Net: NetName=CAN1L Pin=J?-2
+Removed Pin From Net: NetName=CAN1G Pin=J?-3
+Removed Pin From Net: NetName=CAN2H Pin=J?-4
+Removed Pin From Net: NetName=CAN2L Pin=J?-5
+Removed Pin From Net: NetName=CAN2G Pin=J?-6
+Removed Pin From Net: NetName=VCC_5V Pin=U1-3
+Removed Pin From Net: NetName=GND Pin=U1-5
+Removed Pin From Net: NetName=GND Pin=U2-1
+Removed Pin From Net: NetName=VCC_3V3 Pin=U2-2
+Removed Pin From Net: NetName=VCC_3V3 Pin=U2-2
+Removed Pin From Net: NetName=VCC_5V Pin=U2-3
+Change Component Designator: OldDesignator=H4 NewDesignator=H1
+Change Component Designator: OldDesignator=H5 NewDesignator=H2

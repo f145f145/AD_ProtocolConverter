@@ -1,0 +1,63 @@
+Change Component Footprint: Designator=H1 Old Footprint=CONN-TH_B2B-PH-K-S New Footprint=CONN-SMD_2P-P2.00_WF-1F200A2P
+Change Component Comment : Designator=H1 Old Comment=PH 2P New Comment=PH2.0ÎÔÌù
+Change component parameters: Designator = "H1" ("H1"); Footprint = "CONN-TH_B2B-PH-K-S"; UniqueID = "\VXJMJYNB" ("\VXJMJYNB")
+Change component parameters (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Material"; Value = "»ÆÍ­"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Plating"; Value = "Îý"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Current Rating (Max)"; Value = "2A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20240628/9A10E9A7A4A9C30642D4ACC03BBA216B.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device"; Value = "WF-1F200A2P"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LCSC Part Name"; Value = "¼ä¾à2.0mm ÎÔÌù 1x2P"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "BXCONN(±¦Ñ¶)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "WF-1F200A2P"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Style"; Value = "ÎÔÌù"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Pins"; Value = "2P"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of PINs Per Row"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Rows"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Operating Temperature Range"; Value = "-25¡æ~+85¡æ"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins Structure"; Value = "1x2P"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pitch"; Value = "2mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Reference Series"; Value = "PH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Footprint"; Value = "SMD,P=2mm,ÎÔÌù"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C23397052"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Symbol"; Value = "WF-1F200A2P"; VariantName = "[No Variations]"
+Added Component: Designator=LED1(LED0603-RD_1)
+Add component (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20200820/C84267_04BA7703640BAC111D09F5EFB971FBF3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "NCD0603G1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Forward Current"; Value = "20mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Illumination Color"; Value = "´äÂÌÉ«"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Name"; Value = "NCD0603G1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lens Color"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Luminous Intensity"; Value = "330mcd~900mcd"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "¹úÐÇ¹âµç"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "NCD0603G1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature"; Value = "-30¡æ~+85¡æ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power(Watts)"; Value = "72mW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Footprint"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C84267"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Symbol"; Value = "FC-D1608UGK-520D10"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Viewing Angle"; Value = "130¡ã"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - Forward(Vf)"; Value = "2.6V~3.6V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Wavelength - Dominant"; Value = "515nm~530nm"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=0V Pin=H1-3
+Added Pin To Net: NetName=0V Pin=H1-4
+Added Pin To Net: NetName=GND Pin=LED1-1
+Added Pin To Net: NetName=NetLED1_2 Pin=LED1-2
+Added Member To Class: ClassName=ProtocolConverter Member=Component C? 9pF 50V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C? 9pF 50V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C? 100nF 50V
+Added Member To Class: ClassName=Power Member=Component LED1 NCD0603G1
+Added Member To Class: ClassName=ProtocolConverter Member=Component R? 10K¦¸
+Added Member To Class: ClassName=ProtocolConverter Member=Component R? 10K¦¸
+Added Member To Class: ClassName=ProtocolConverter Member=Component R? 22¦¸
+Added Member To Class: ClassName=Power Member=Component U1 B2405S-2WR3
+Added Member To Class: ClassName=ProtocolConverter Member=Component U4 STM32H723VGT6
+Added Member To Class: ClassName=ProtocolConverter Member=Component U?? W25Q64JVSSIQ
+Added Member To Class: ClassName=ProtocolConverter Member=Component U?? ESD9B5.0ST5G

@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=GND Pin=H4-5
+Removed Pin From Net: NetName=GND Pin=H4-6
+Change Component Footprint: Designator=H4 Old Footprint=CONN-SMD_4P-P1.25_WAFER-MX1.25-4PWB New Footprint=Pin HDR1X4/2.54mm-S
+Change Component Comment : Designator=H4 Old Comment=MX1.25-4PWB New Comment=2.54-1¡Á4P
+Change component parameters: Designator = "H4" ("H4"); Footprint = "CONN-SMD_4P-P1.25_WAFER-MX1.25-4PWB"; UniqueID = "\PIKJXJAR" ("\PIKJXJAR")

@@ -1,0 +1,28 @@
+Added Component: Designator=U??(SO-20_L12.8-W7.5-P1.27-LS10.3-BL)
+Add component (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20170707/1499421567880.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "ADM3053BRWZ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Name"; Value = "集成隔离DC/DC转换器的信号和电源隔离CAN收发器"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "ADI(亚德诺)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "ADM3053BRWZ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Footprint"; Value = "SO-20-300mil"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C579192"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Symbol"; Value = "ADM3053BRW_C579192"; VariantName = "[No Variations]"
+Added Component: Designator=U?(SO-20_L12.8-W7.5-P1.27-LS10.3-BL)
+Add component (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20170707/1499421567880.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "ADM3053BRWZ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Name"; Value = "集成隔离DC/DC转换器的信号和电源隔离CAN收发器"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "ADI(亚德诺)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "ADM3053BRWZ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Footprint"; Value = "SO-20-300mil"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C579192"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Symbol"; Value = "ADM3053BRW_C579192"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=ProtocolConverter Member=Component U?? ADM3053BRWZ
+Added Member To Class: ClassName=ProtocolConverter Member=Component U? ADM3053BRWZ

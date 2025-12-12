@@ -1,0 +1,18 @@
+Change Component Comment : Designator=R12 Old Comment=120¦¸ New Comment=240¦¸
+Added Pin To Net: NetName=NetC16_2 Pin=C18-2
+Added Pin To Net: NetName=NetC16_2 Pin=C19-2
+Added Pin To Net: NetName=NetC24_2 Pin=C26-2
+Added Pin To Net: NetName=NetC24_2 Pin=C27-2
+Added Pin To Net: NetName=NetC16_2 Pin=U4-12
+Added Pin To Net: NetName=CAN1G Pin=U4-18
+Added Pin To Net: NetName=NetC24_2 Pin=U5-12
+Added Pin To Net: NetName=CAN2G Pin=U5-18
+Change Net Name : Old Net Name=NetC16_2 New Net Name=VISO1
+Change Net Name : Old Net Name=NetC24_2 New Net Name=VISO2
+Added Member To Class: ClassName=ProtocolConverter Member=Component H1 PZ200V-11-04P
+Added Member To Class: ClassName=ProtocolConverter Member=Component H2 PZ200V-11-04P
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
+Added Rule: Name=Schematic Supply Nets_2
+Added Rule: Name=Schematic Supply Nets_3
+Added Rule: Name=Schematic Supply Nets_4

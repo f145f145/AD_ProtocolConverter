@@ -1,0 +1,310 @@
+Removed Pin From Net: NetName=CANG Pin=C6-1
+Removed Pin From Net: NetName=PE Pin=C6-2
+Removed Pin From Net: NetName=VCC_3V3 Pin=C13-2
+Removed Pin From Net: NetName=VCC_3V3 Pin=D3-1
+Removed Pin From Net: NetName=GND Pin=D3-2
+Removed Pin From Net: NetName=CAN1H Pin=H2-1
+Removed Pin From Net: NetName=CAN1L Pin=H2-2
+Removed Pin From Net: NetName=CANG Pin=H3-3
+Removed Pin From Net: NetName=CANG Pin=H3-4
+Removed Pin From Net: NetName=CANG Pin=H3-5
+Removed Pin From Net: NetName=PE Pin=R3-1
+Removed Pin From Net: NetName=CANG Pin=R3-2
+Removed Pin From Net: NetName=CAN1H Pin=R10-1
+Removed Pin From Net: NetName=CAN1L Pin=R10-2
+Removed Pin From Net: NetName=0V Pin=U1-1
+Removed Pin From Net: NetName=24V Pin=U1-2
+Removed Pin From Net: NetName=GND Pin=U1-4
+Removed Pin From Net: NetName=VCC_5V Pin=U1-5
+Removed Pin From Net: NetName=VCC_3V3 Pin=U5-1
+Removed Pin From Net: NetName=GND Pin=U5-2
+Removed Pin From Net: NetName=CAN1_RX(PD00) Pin=U5-3
+Removed Pin From Net: NetName=CAN1_TX(PD01) Pin=U5-4
+Removed Pin From Net: NetName=CAN3_RX(PD12) Pin=U5-5
+Removed Pin From Net: NetName=CAN3_TX(PD13) Pin=U5-6
+Removed Pin From Net: NetName=CAN2H Pin=U5-7
+Removed Pin From Net: NetName=CAN2L Pin=U5-8
+Removed Pin From Net: NetName=CANG Pin=U5-9
+Removed Pin From Net: NetName=CAN1H Pin=U5-10
+Removed Pin From Net: NetName=CAN1L Pin=U5-11
+Removed Pin From Net: NetName=CANG Pin=U5-12
+Removed Member From Class: ClassName=Power Member=C6
+Removed Member From Class: ClassName=ProtocolConverter Member=D3
+Removed Member From Class: ClassName=Power Member=R3
+Removed Member From Class: ClassName=ProtocolConverter Member=U?
+Change Component Footprint: Designator=C1 Old Footprint=0603_C New Footprint=0805_C
+Change Component Footprint: Designator=U5 Old Footprint=COMM-TH_CTM8251KAD New Footprint=SO-20_L12.8-W7.5-P1.27-LS10.3-BL
+Change Component Footprint: Designator=U1 Old Footprint=PWRM-SMD_B24XXXT-2WR3 New Footprint=PWRM-SMD_K78XXMT-500R4
+Change Component Comment : Designator=C1 Old Comment=1uF 50V New Comment=10uF 50V
+Change Component Comment : Designator=C2 Old Comment=10uF 50V New Comment=22uF 25V
+Change Component Comment : Designator=C13 Old Comment=100nF 50V New Comment=10uF 25V
+Change Component Comment : Designator=F1 Old Comment=1206L020/36NR New Comment=1206L050/48NR
+Change Component Comment : Designator=U1 Old Comment=B2405XT-2WR3 New Comment=K7805MT-500R4
+Change Component Comment : Designator=U5 Old Comment=CTM8251KAD New Comment=ADM3053BRWZ
+Change Component Designator: OldDesignator=C13 NewDesignator=C14
+Change Component Designator: OldDesignator=U?? NewDesignator=U4
+Change component parameters: Designator = "F1" ("F1"); Footprint = "F1206"; UniqueID = "\SAEPLQBY" ("\SAEPLQBY")
+Change component parameters (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Current - Max"; Value = "40A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20241024/356C6FB7E5875CF663EF30D2C8621235.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device"; Value = "1206L050/48NR"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Hold Current"; Value = "500mA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LCSC Part Name"; Value = "48V 0.50A 1206 自恢复"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "LUTE(陆特)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "1206L050/48NR"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Operating Temperature"; Value = "-40℃~+85℃"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power Dissipation"; Value = "1W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Resistance - Initial (Ri) (Min)"; Value = "150mΩ"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Resistance - Post Trip (R1) (Max)"; Value = "850mΩ"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Footprint"; Value = "1206"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C42369219"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Symbol"; Value = "1206L050/48NR"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Time to Trip(Max)"; Value = "100ms"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Trip Current"; Value = "1A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage - Max"; Value = "48V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "U1" ("U1"); Footprint = "PWRM-SMD_B24XXXT-2WR3"; UniqueID = "\MROBFVSF" ("\MROBFVSF")
+Change component parameters (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Conversion Efficiency"; Value = "91%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20210113/C2684892_02FC32718C7DC927B442F3F3E1EC1F74.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device"; Value = "K7805MT-500R4"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Input Voltage(DC)"; Value = "7V~31V；6.5V~36V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LCSC Part Name"; Value = "MSL=3，上机前请烘烤"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "MORNSUN(金升阳)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "K7805MT-500R4"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Channel"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Current (Max)"; Value = "500mA；300mA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Power"; Value = "4W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Voltage"; Value = "5V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Footprint"; Value = "SMD-6P,9x7mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C2684892"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Symbol"; Value = "K7805MT-500R4"; VariantName = "[No Variations]"
+Change component parameters: Designator = "U5" ("U5"); Footprint = "COMM-TH_CTM8251KAD"; UniqueID = "\FVSEAOYD" ("\FVSEAOYD")
+Change component parameters (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20170707/1499421567880.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device"; Value = "ADM3053BRWZ"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LCSC Part Name"; Value = "集成隔离DC/DC转换器的信号和电源隔离CAN收发器"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "ADI(亚德诺)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "ADM3053BRWZ"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Footprint"; Value = "SO-20-300mil"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C579192"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Symbol"; Value = "ADM3053BRW_C579192"; VariantName = "[No Variations]"
+Added Component: Designator=C12(0603_C)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_15331.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C14663"; VariantName = "[No Variations]"
+Added Component: Designator=C13(0603_C)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_15331.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C14663"; VariantName = "[No Variations]"
+Added Component: Designator=C15(0603_C)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_15331.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C14663"; VariantName = "[No Variations]"
+Added Component: Designator=C16(0603_C)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_15331.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C14663"; VariantName = "[No Variations]"
+Added Component: Designator=C17(0603_C)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_15331.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C14663"; VariantName = "[No Variations]"
+Added Component: Designator=C18(0603_C)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_15331.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C14663"; VariantName = "[No Variations]"
+Added Component: Designator=C19(0603_C)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_15331.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C14663"; VariantName = "[No Variations]"
+Added Component: Designator=C20(0603_C)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_15331.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C14663"; VariantName = "[No Variations]"
+Added Component: Designator=C21(0603_C)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_15331.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C14663"; VariantName = "[No Variations]"
+Added Component: Designator=C22(0603_C)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_15331.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C14663"; VariantName = "[No Variations]"
+Added Component: Designator=C23(0603_C)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_15331.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C14663"; VariantName = "[No Variations]"
+Added Component: Designator=C24(0603_C)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_15331.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C14663"; VariantName = "[No Variations]"
+Added Component: Designator=C25(0603_C)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_15331.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C14663"; VariantName = "[No Variations]"
+Added Component: Designator=C26(0603_C)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_15331.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C14663"; VariantName = "[No Variations]"
+Added Component: Designator=C27(0603_C)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_15331.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C14663"; VariantName = "[No Variations]"
+Added Component: Designator=R11(0603_R)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_26547.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notepad"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C25804"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C12-1
+Added Pin To Net: NetName=VCC_3V3 Pin=C12-2
+Added Pin To Net: NetName=GND Pin=C13-1
+Added Pin To Net: NetName=VCC_3V3 Pin=C13-2
+Added Pin To Net: NetName=VCC_5V Pin=C14-2
+Added Pin To Net: NetName=GND Pin=C15-1
+Added Pin To Net: NetName=VCC_5V Pin=C15-2
+Added Pin To Net: NetName=GND Pin=C20-1
+Added Pin To Net: NetName=VCC_3V3 Pin=C20-2
+Added Pin To Net: NetName=GND Pin=C21-1
+Added Pin To Net: NetName=VCC_3V3 Pin=C21-2
+Added Pin To Net: NetName=GND Pin=C22-1
+Added Pin To Net: NetName=VCC_5V Pin=C22-2
+Added Pin To Net: NetName=GND Pin=C23-1
+Added Pin To Net: NetName=VCC_5V Pin=C23-2
+Added Pin To Net: NetName=CAN1L Pin=H2-1
+Added Pin To Net: NetName=CAN1H Pin=H2-2
+Added Pin To Net: NetName=CAN1L Pin=R10-1
+Added Pin To Net: NetName=CAN1H Pin=R10-2
+Added Pin To Net: NetName=CAN2L Pin=R11-1
+Added Pin To Net: NetName=CAN2H Pin=R11-2
+Added Pin To Net: NetName=24V Pin=U1-1
+Added Pin To Net: NetName=0V Pin=U1-2
+Added Pin To Net: NetName=VCC_5V Pin=U1-3
+Added Pin To Net: NetName=GND Pin=U1-5
+Added Pin To Net: NetName=GND Pin=U4-1
+Added Pin To Net: NetName=GND Pin=U4-3
+Added Pin To Net: NetName=CAN1_RX(PD00) Pin=U4-4
+Added Pin To Net: NetName=CAN1_TX(PD01) Pin=U4-5
+Added Pin To Net: NetName=VCC_3V3 Pin=U4-6
+Added Pin To Net: NetName=GND Pin=U4-7
+Added Pin To Net: NetName=VCC_5V Pin=U4-8
+Added Pin To Net: NetName=GND Pin=U4-9
+Added Pin To Net: NetName=GND Pin=U4-10
+Added Pin To Net: NetName=CAN1L Pin=U4-15
+Added Pin To Net: NetName=CAN1H Pin=U4-17
+Added Pin To Net: NetName=GND Pin=U5-1
+Added Pin To Net: NetName=GND Pin=U5-3
+Added Pin To Net: NetName=CAN3_RX(PD12) Pin=U5-4
+Added Pin To Net: NetName=CAN3_TX(PD13) Pin=U5-5
+Added Pin To Net: NetName=VCC_3V3 Pin=U5-6
+Added Pin To Net: NetName=GND Pin=U5-7
+Added Pin To Net: NetName=VCC_5V Pin=U5-8
+Added Pin To Net: NetName=GND Pin=U5-9
+Added Pin To Net: NetName=GND Pin=U5-10
+Added Pin To Net: NetName=CAN2L Pin=U5-15
+Added Pin To Net: NetName=CAN2H Pin=U5-17
+Added Pin To Net: NetName=CAN1G Pin=C16-1
+Added Pin To Net: NetName=CAN1G Pin=C17-1
+Added Pin To Net: NetName=CAN1G Pin=C18-1
+Added Pin To Net: NetName=CAN1G Pin=C19-1
+Added Pin To Net: NetName=CAN1G Pin=U4-11
+Added Pin To Net: NetName=CAN1G Pin=U4-13
+Added Pin To Net: NetName=CAN1G Pin=U4-16
+Added Pin To Net: NetName=CAN1G Pin=U4-20
+Added Net: Name=CAN1G
+Added Pin To Net: NetName=CAN2G Pin=C24-1
+Added Pin To Net: NetName=CAN2G Pin=C25-1
+Added Pin To Net: NetName=CAN2G Pin=C26-1
+Added Pin To Net: NetName=CAN2G Pin=C27-1
+Added Pin To Net: NetName=CAN2G Pin=H3-4
+Added Pin To Net: NetName=CAN2G Pin=H3-5
+Added Pin To Net: NetName=CAN2G Pin=U5-11
+Added Pin To Net: NetName=CAN2G Pin=U5-13
+Added Pin To Net: NetName=CAN2G Pin=U5-16
+Added Pin To Net: NetName=CAN2G Pin=U5-20
+Added Net: Name=CAN2G
+Added Pin To Net: NetName=NetC16_2 Pin=C16-2
+Added Pin To Net: NetName=NetC16_2 Pin=C17-2
+Added Pin To Net: NetName=NetC16_2 Pin=U4-19
+Added Net: Name=NetC16_2
+Added Pin To Net: NetName=NetC18_2 Pin=C18-2
+Added Pin To Net: NetName=NetC18_2 Pin=C19-2
+Added Pin To Net: NetName=NetC18_2 Pin=U4-12
+Added Net: Name=NetC18_2
+Added Pin To Net: NetName=NetC24_2 Pin=C24-2
+Added Pin To Net: NetName=NetC24_2 Pin=C25-2
+Added Pin To Net: NetName=NetC24_2 Pin=U5-19
+Added Net: Name=NetC24_2
+Added Pin To Net: NetName=NetC26_2 Pin=C26-2
+Added Pin To Net: NetName=NetC26_2 Pin=C27-2
+Added Pin To Net: NetName=NetC26_2 Pin=U5-12
+Added Net: Name=NetC26_2
+Added Member To Class: ClassName=ProtocolConverter Member=Component C12 10nF 25V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C14 10uF 25V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C15 100nF 50V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C16 100nF 50V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C17 10nF 25V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C18 100nF 50V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C19 10uF 25V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C20 10nF 25V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C21 100nF 50V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C22 10uF 25V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C23 100nF 50V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C24 100nF 50V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C25 10nF 25V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C26 100nF 50V
+Added Member To Class: ClassName=ProtocolConverter Member=Component C27 10uF 25V
+Added Member To Class: ClassName=ProtocolConverter Member=Component R11 120Ω
